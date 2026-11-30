@@ -143,3 +143,5 @@ if ur == int(ur) :
       print(f'нечет {ur % 2}')
 else:
   print('нецелое нельзя посчитать отстаток')
+
+Python
